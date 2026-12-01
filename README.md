@@ -1,2 +1,2 @@
-# simple-mamu
+# namskara sir
 LEARNING FOR GIT AND GITHUB (DEVOPS SDP TRAINING
